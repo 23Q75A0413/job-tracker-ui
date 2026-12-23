@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width-device-width,iniial-scale=1.0">
+      <title>Job Application Tracker</title>
+      
+    </head>
+    <body>
+        <header>
+            <h1>Job Tracker App</h1>
+            <h3>This app tracks companies, roles, status, application dates simply with your regarding skills </h3>
+        </header>
+        <main>
+            <section>
+                <form action="index.php" method="get">
+                    <label for="company-name">Company Name:</label>
+                    <input name="company-name" type="text" id="company-name" required> 
+                    
+                 
+                    <label for="role-title">Role Title:</label>
+                    <input name="role-title" type="text" id="role-title" required>
+                
+
+                    <label for="status">Status:</label>
+                    <select name="status" id="status">
+                        <option value="applied">applied</option>
+                        <option value="interview">interview</option>
+                        <option value="offer">offer</option>
+                        <option value="rejected">rejected</option>
+                    </select>
+
+                    <label for="applied-date">Applied Date:</label>
+                    <input name="applied-date" type="date" id="applied-date" required>
+
+                    <button type="submit">Add Application</button>
+                </form>
+            </section>
+            <section>
+                <h2>Tracked Application</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company Name</th>
+                            <th>Role Title</th>
+                            <th>Status</th>
+                            <th>Interview Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Google</td>
+                            <td>Data Analyst</td>
+                            <td>Applied</td>
+                            <td>10-01-2027</td>
+                        </tr>
+                        <tr>
+                            <td>Microsoft</td>
+                            <td>Software dev</td>
+                            <td>Interview</td>
+                            <td>01-01-2027</td>
+                        </tr>
+                        <tr>
+                            <td>Open AI</td>
+                            <td>AI Engineer</td>
+                            <td>offer</td>
+                            <td>25-12-2026</td>
+                        </tr>
+                        <tr>
+                            <td>Google</td>
+                            <td>Software Dev</td>
+                            <td>Rejected</td>
+                            <td>23-12-2027</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <p>a reminder that this is the frontend UI before wiring the backend</p>
+        </footer>
+    </body>
+</html>
+git add index.html style.css
+git commit -m "add static HTML/CSS UI for Job Application Tracker"
+git branch -M main
+git remote add origin <your-repo-url>
+git push -u origin main
